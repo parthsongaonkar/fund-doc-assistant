@@ -1,6 +1,7 @@
 # PPS Index Fund: Information Memorandum
 
 This document is fictional and has been created for a software project. It does not describe a real fund.
+Date of issue: 1 October 2026
 
 ## 1. Important Notice
 

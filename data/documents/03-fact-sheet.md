@@ -2,6 +2,8 @@
 
 This document is fictional and has been created for a software project. It does not describe a real fund.
 
+Date of issue: 1 June 2026
+
 ## 1. Fund at a Glance
 
 - **Fund:** PPS Index Fund
@@ -30,12 +32,12 @@ The Fund targets a return of 8% per year. This is a target only. It is not guara
 
 ## 6. Income and Valuation
 
-- **Distributions:** paid half-yearly
+- **Income payouts:** twice a year
 - **Valuation:** monthly
 
 ## 7. Withdrawing Your Money
 
-Each investment is locked in for 2 years. After that, investors can redeem each quarter. At least 30 days' written notice is needed. Redeeming early is possible, but a fee applies. The Fund may limit total redemptions in a quarter.
+Each investment is locked in for 2 years. After that, investors can redeem each quarter. At least 60 days' written notice is needed. Redeeming early is possible, but a fee applies. The Fund may limit total redemptions in a quarter.
 
 ## 8. Important Information
 

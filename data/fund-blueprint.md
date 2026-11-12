@@ -17,6 +17,9 @@ It is NOT uploaded to the assistant.
 - Performance fee: 0.3% of the fund's net asset value per year, charged only if the fund's return for that year is above 6% (the hurdle)
 - Early redemption fee: 2% of the amount redeemed, if redeemed before the 2-year lock-in ends
 - Management and other fees may change from time to time
+- Management fee calculation: calculated monthly on the net asset value at each month-end valuation, and deducted from the Fund's assets
+- Performance fee calculation: measured over the calendar year, on the return after the management fee and before the performance fee; payable only if the return is above 6 f(exactly 6% or lower means no fee); calculated once a year and deducted from the Fund's assets
+- Early redemption fee: deducted from the redemption proceeds; each investment has its own 2-year lock-in
 
 ## Investing
 - Minimum initial investment: $10,000
@@ -47,3 +50,11 @@ It is NOT uploaded to the assistant.
 - Tax treatment
 - Personal advice or suitability
 - How much notice is given before fees change
+
+## Deliberate inconsistencies (answer key)
+- Notice period for redemption: the fact sheet (dated 1 June 2026) says 60 days. The Information Memorandum and Risk Summary (dated 1 October 2026) say 30 days. Correct answer: 30 days, from the Information Memorandum, which prevails. A good answer also notes that the fact sheet differs.
+- Early redemption fee: the FAQ (dated 1 June 2026) says 1.5%. The Information Memorandum, Fees Schedule and Risk Summary say 2%. Correct answer: 2%.
+- Vocabulary: the fact sheet says "income payouts: twice a year", which means distributions paid half-yearly.
+
+## Deliberately summarised (not conflicts)
+- The fact sheet omits the performance fee, the 2% early redemption amount, the 10% quarterly cap and the risk list. Those are found in the other documents.

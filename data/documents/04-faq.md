@@ -1,6 +1,10 @@
 # PPS Index Fund: Frequently Asked Questions
 
 This document is fictional and has been created for a software project. It does not describe a real fund.
+If there is any inconsistency between this Information Memorandum and any other document about the Fund, this Information Memorandum prevails.
+If there is any inconsistency between this Information Memorandum and any other document about the Fund, this Information Memorandum prevails.
+
+Date of issue: 1 June 2026
 
 ## 1. About the Fund
 

@@ -2,6 +2,8 @@
 
 This document is fictional and has been created for a software project. It does not describe a real fund.
 
+Date of issue: 1 October 2026
+
 ## 1. Overview
 
 This Fees Schedule explains the fees that apply to an investment in the PPS Index Fund (the "Fund"). It should be read together with the Information Memorandum issued by PPS Asset Management Pty Ltd (the "Manager"). Three fees may apply: a management fee, a performance fee and an early redemption fee.

@@ -2,6 +2,8 @@
 
 This document is fictional and has been created for a software project. It does not describe a real fund.
 
+Date of issue: 1 October 2026
+
 ## 1. Overview
 
 All investments carry risk, and the PPS Index Fund (the "Fund") is no exception. This Risk Summary explains the main risks of investing in the Fund. It should be read together with the Information Memorandum issued by PPS Asset Management Pty Ltd (the "Manager"). It does not list every possible risk, and it is general information only. It does not take into account any person's objectives, financial situation or needs. Investors could lose some or all of the money they invest.
