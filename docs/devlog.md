@@ -23,3 +23,21 @@
 - Git (history) and GitHub (online copy) are connected with `git remote add origin`
 
 **Next:** Write the project scope (half a page).
+
+## Session 3: Fund documents, part 1 (12 Nov 2026)
+
+**Goal:** Write the first documents the assistant will search.
+
+**What I did:**
+- Created the fund blueprint (data/fund-blueprint.md), a private fact list that is not uploaded
+- Personalised the fund details (name, manager, trustee, fees and redemption rules)
+- Wrote the information memorandum, fees schedule and fact sheet in data/documents/
+
+**Decisions:**
+- Kept the blueprint outside data/documents so the assistant can't read it. It is my answer key.
+- Made the fact sheet short on purpose. Some facts (performance fee, 10% cap, risks) are only in the other documents.
+- Documents use numbered sections so answers can cite a section.
+
+**Concept learned:** One source of truth for facts keeps several documents consistent.
+
+**Next:** Write the FAQ and risk summary, then add deliberate overlaps and conflicts.
