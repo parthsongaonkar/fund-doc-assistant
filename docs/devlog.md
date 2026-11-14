@@ -76,3 +76,9 @@ I wrote conflict, wording and not-covered questions, and that the Information Me
 **Concept learned:** Writing the questions and answers before the build means I can't adjust the test to fit the results.
 
 **Next:** Create the Foundry project, deploy a model, and run the 32 questions without the documents to get a baseline score.
+
+## Session 5: Azure trial ended (14 Nov 2026)
+**What happened:** Foundry said there was no active subscription. The Azure portal's billing summary showed the free trial credit had expired.
+**What I learned:** Foundry only checks for a usable subscription. Billing, upgrades and budgets are in the Azure portal.
+**Decision:** Build everything that doesn't need Azure first (scripts, scoring sheet, README), then upgrade once and run everything in one short session.
+**Done today:** Installed packages, created requirements.txt and a local .env that Git ignores.
