@@ -41,3 +41,11 @@
 **Concept learned:** One source of truth for facts keeps several documents consistent.
 
 **Next:** Write the FAQ and risk summary, then add deliberate overlaps and conflicts.
+
+## Session 3 (continued): Test questions (12 Nov 2026)
+**What I did:** Wrote five fund documents with deliberate conflicts, added an eligibility criterion, and wrote the first 17 test questions with expected answers.
+**Decision:** The Information Memorandum is the correct source whenever documents conflict.
+**Learned:** git add stages every changed file, and the commit message is only a label.
+**Next:** Add questions 18 to 32, then build the baseline test.
+
+I wrote conflict, wording and not-covered questions, and that the Information Memorandum is the correct source in every conflict
