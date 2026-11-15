@@ -30,6 +30,7 @@ def main():
             "expected_answer": q["expected_answer"],
             "expected_source": q["expected_source"],
             "model_answer": r["answer"] if r else "MISSING",
+            "cited_sources": r.get("sources", "") if r else "",
             "score": "",
             "invented_facts": "",
             "notes": "",

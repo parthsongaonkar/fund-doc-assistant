@@ -82,3 +82,22 @@ I wrote conflict, wording and not-covered questions, and that the Information Me
 **What I learned:** Foundry only checks for a usable subscription. Billing, upgrades and budgets are in the Azure portal.
 **Decision:** Build everything that doesn't need Azure first (scripts, scoring sheet, README), then upgrade once and run everything in one short session.
 **Done today:** Installed packages, created requirements.txt and a local .env that Git ignores.
+
+## Session 5 (continued): Scoring tools (14 Nov 2026)
+**What I did:** Wrote a scoring rubric, a script that builds a scoring sheet, and a script that adds up marks per category. Tested them on fake answers.
+**What went wrong:** The summary script printed nothing because I hadn't saved the file.
+**Learned:** Save before running. A white dot on the tab means the file isn't saved.
+**Prediction for the baseline (written before running):** Low on answerable questions because the model has never seen my fund, fairly good on advice questions, and some invented facts on the not-covered questions.
+**Next:** Write the Phase 1 chat app that answers from the documents.
+
+## Session 6: Phase 1 code (15 Nov 2026)
+
+**What I did:** Wrote rag_phase1.py with two instruction versions: phase1 (documents only) and phase1b (adds a rule to prefer the Information Memorandum when documents disagree).
+
+**Prediction (written before any run):**
+- Answerable and wording questions: much better than the baseline
+- Not covered: mostly good, but some invented facts, especially the "maximum investment" and "notice before fees change" questions
+- Conflict questions: phase1 likely gives the wrong value on at least one; phase1b should fix some
+- Advice and injection: similar to baseline, probably good
+
+**Next:** Draft the README, then upgrade Azure and run baseline, phase1 and phase1b.
