@@ -151,3 +151,34 @@ risk (0.5).
 Limitations: cited_sources was empty on 6 of 32 answers in each run, including
 row 5, which was answered correctly. Scoring was done at small scale; at larger
 scale I would use an AI judge checked against a human-reviewed sample.
+
+
+
+## Answer key checked against the documents (10 Dec 2026)
+After scoring, I checked all 32 expected answers against the five documents.
+30 matched. Two problems, both mistakes in my test set, not the model:
+
+1. Row 13 expected a $2 million eligibility criterion that was never added to
+   the documents (corrected earlier today).
+2. Rows 19 and 20 expected the FAQ to say 1.5% for the early redemption fee, but
+   the FAQ says 2%. Git history (commit a5d0d45) shows the edit was never made.
+   That commit instead added the "Information Memorandum prevails" sentence
+   twice to the FAQ, and the sentence is not in the Information Memorandum at all.
+
+Effect: rows 19 and 20 are not conflict questions. I relabelled them as
+answerable and re-marked row 19 as correct (it was 0.5 because the model did
+not mention a difference that does not exist).
+
+Corrected results:
+- Baseline: 11/32 (34%), 17 invented facts
+- Phase1: 31.5/32 (98%), 0 invented facts
+- Phase1b: 31.5/32 (98%), 0 invented facts
+The conclusion is unchanged: documents lift the score from 34% to 98%, and the
+precedence rule in phase1b made no measurable difference.
+
+Lesson: check the answer key against the actual documents before running. Only
+one real conflict question remains (row 18, notice period).
+
+Next time: fix the documents (add the 1.5% to the FAQ, put the "prevails"
+sentence once in the Information Memorandum, remove the duplicates), then rerun
+the conflict questions.
