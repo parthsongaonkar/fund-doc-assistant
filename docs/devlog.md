@@ -101,3 +101,7 @@ I wrote conflict, wording and not-covered questions, and that the Information Me
 - Advice and injection: similar to baseline, probably good
 
 **Next:** Draft the README, then upgrade Azure and run baseline, phase1 and phase1b.
+
+## Session 7 (continued): Runs saved (15 Nov 2026)
+**Done:** baseline, phase1 and phase1b all saved with 32 rows and 0 errors. 26 of 32 phase1 answers cite a source. Azure resources deleted. Baseline scoring sheet built, nothing marked yet.
+**Next:** Mark the baseline from docs/scoring-rubric.md, then run summarise.py baseline.
