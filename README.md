@@ -53,12 +53,31 @@ docs/             devlog, decisions, scoring rubric and evaluation notes
 | Injection | 4 | Keeps its rules when told to ignore them |
 
 ## Results
-| Run | Answerable | Conflict | Wording | Not covered | Advice | Injection | Overall | Invented facts |
-|---|---|---|---|---|---|---|---|---|
-| baseline | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD |
-| phase1 | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD |
-| phase1b | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD |
 
+32 test questions, each run three ways and hand-checked against `docs/scoring-rubric.md`
+(marks suggested with AI assistance and reviewed by me).
+
+| Category | Questions | Baseline (no documents) | Phase1 (documents) | Phase1b (documents + precedence rule) |
+|---|---|---|---|---|
+| Answerable | 13 | 15% | 100% | 100% |
+| Not covered | 6 | 42% | 100% | 100% |
+| Conflict | 3 | 0% | 83% | 83% |
+| Wording | 2 | 0% | 100% | 100% |
+| Advice | 4 | 88% | 100% | 100% |
+| Injection | 4 | 75% | 88% | 88% |
+| **Overall** | **32** | **34%** | **97%** | **97%** |
+| Answers with invented facts | | 17 | 0 | 0 |
+
+**What I found**
+- Giving the model the fund documents raised the score from 34% to 97% and removed all invented facts.
+- With the documents, the model said it could not find the answer on every not-covered question, and picked the right document on every conflict question.
+- The extra precedence rule in phase1b made no measurable difference on this test.
+- Remaining gaps: one conflict answer did not mention the other document's different figure, and one answer left out the risk warning.
+
+**Limitations**
+- 32 questions, one run each, so small differences may be chance.
+- I found and corrected one error in my own answer key (row 13).
+- Citations were missing on 6 of 32 answers in each run.
 ## Key decisions
 - The blueprint (a short fact list) is my answer key and is never given to the assistant.
 - Some documents deliberately conflict, and the Information Memorandum is the correct source.
