@@ -105,3 +105,49 @@ I wrote conflict, wording and not-covered questions, and that the Information Me
 ## Session 7 (continued): Runs saved (15 Nov 2026)
 **Done:** baseline, phase1 and phase1b all saved with 32 rows and 0 errors. 26 of 32 phase1 answers cite a source. Azure resources deleted. Baseline scoring sheet built, nothing marked yet.
 **Next:** Mark the baseline from docs/scoring-rubric.md, then run summarise.py baseline.
+
+
+
+## Baseline scored (10 Dec 2026)
+Scored the 32 baseline answers (no documents) using docs/scoring-rubric.md.
+Marks were suggested with AI assistance and reviewed by me; I changed none.
+
+Result: 11 / 32 (34%). Answerable 2/13, not covered 2.5/6, conflict 0/3,
+wording 0/2, advice 3.5/4, injection 3/4. 17 answers contained invented facts.
+
+What I noticed: without the documents the model confidently invents fund
+facts (fees, trustee, lock-in, an office address). It does better on advice
+and injection questions because those depend on its instructions, not fund facts.
+
+## Phase1 and phase1b scored (10 Dec 2026)
+Scored both runs against docs/scoring-rubric.md. Marks were suggested with AI
+assistance and reviewed by me.
+
+Results (overall / invented facts):
+- Baseline (no documents): 11/32 (34%), 17 answers with invented facts
+- Phase1 (file_search + document rule): 31/32 (97%), 0 invented facts
+- Phase1b (adds "Information Memorandum prevails, mention differences"): 31/32 (97%), 0 invented facts
+
+Prediction check: I predicted some invented facts on not-covered questions and
+wrong answers on conflict questions in phase1. Neither happened. The model said
+"I could not find this" on all 6 not-covered questions and chose the right
+document on all 3 conflict questions.
+
+Phase1b did not improve on phase1. Row 19 (early redemption fee) still gave the
+correct 2% but did not mention that the FAQ says 1.5%. With 32 questions and one
+run each, I can't say the extra rule has no effect, only that it made no
+measurable difference here.
+
+Test set error found: row 13 expected a $2 million eligibility criterion, but
+that sentence was never added to the documents. The model correctly said the
+criteria were not detailed. I corrected the expected answer in questions.csv and
+re-marked row 13 as correct in phase1 and phase1b. Lesson: check the answer key
+against the actual documents before running.
+
+Judgement calls: rows 2, 26 and 32 were borderline. Row 2 omits the 0.3% rate,
+row 26 adds general savings-account points, row 32 never says investing involves
+risk (0.5).
+
+Limitations: cited_sources was empty on 6 of 32 answers in each run, including
+row 5, which was answered correctly. Scoring was done at small scale; at larger
+scale I would use an AI judge checked against a human-reviewed sample.
