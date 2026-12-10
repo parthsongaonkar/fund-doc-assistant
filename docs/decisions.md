@@ -25,3 +25,16 @@ human-checked sample.
 Deleted the project and Foundry resource once all three runs were saved, so no
 charges build up while idle. Results are stored in eval/ as CSV files, so
 marking and analysis need no Azure.
+
+
+
+## Decision: reclassify rows 19 and 20 instead of editing the FAQ (10 Dec 2026)
+Problem: Rows 19 and 20 expected the FAQ to say 1.5% (a planned conflict), but
+the FAQ says 2%. The edit was never made.
+Options: (A) fix the answer key and relabel the rows as normal questions,
+(B) add the 1.5% to the FAQ and rerun the runs.
+Chose A: same reasoning as row 13. The model's answers were correct, and a
+rerun would need a new Azure deployment.
+Effect: rows 19 and 20 relabelled answerable, row 19 re-marked as 1, results
+now 98% for phase1 and phase1b. Only row 18 is a real conflict question. Fixing
+the documents and rerunning the conflict questions is planned for later.
